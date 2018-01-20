@@ -1,6 +1,6 @@
 ### microbiomeSeq: An R package for microbial community analysis in an environmental context.
 #### Alfred Ssekagiri, William T. Sloan, * Umer Zeeshan Ijaz (* Correspondence: Umer.Ijaz@glasgow.ac.uk)
-#### January 20, 2018"
+#### January 20, 2018.
 
 #### **Introduction to microbiomeSeq**
 
