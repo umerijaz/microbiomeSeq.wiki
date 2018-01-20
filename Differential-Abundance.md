@@ -140,7 +140,7 @@ To generate plot for multiple testing corrections.
 plot_corrections(kw_sig$SignfeaturesTable)
 ```
 
-<--
+<!--
 <center>
 ![](/Users/macbook/Dropbox/Alfred-Ssekagiri_MSc/manual/markdown_images/multitest.png){
 width=50% }
