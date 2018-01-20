@@ -1,14 +1,14 @@
 ## **Differential abundance**
-Here we implement two functions to find features that are up or down regulated in the compared groups using `DESeq2`package and Kruskal-Wallis test . Functions produce plots of the top most features annotated with corresponding adjusted p-values and abundance distribution. In addition we implement classification using `random forest` classifier to find most import features amongst the differentially expressed features.
+Here we implement two functions to find features that are up or down regulated in the compared groups using `DESeq2`package and Kruskal-Wallis test. Functions produce plots of the top most features annotated with corresponding adjusted p-values and abundance distribution. In addition we implement classification using `random forest` classifier to find most import features amongst the differentially expressed features.
 
 ### **DESeq2 significance**
 Deseq procedure which was originally developed for differential abundance analysis of RNA-seq data is used. In this case, it is supposed that  abundance of a feature in a given sample is modelled as a negative binomial distribution, whose mean depends on sample specific size factor and concentration of that feature in a sample. The wald test is used to test significance of coefficients in a Negative Binomial GLM based on sample estimates.
 
 `physeq` is a required phyloseq object containing taxa abundance and meta data.  `grouping_column` is character string specifying the variable in the meta data with respect to which the data should be grouped, `pvalue.threshold` and `lfc.threshold` are thresholds for p-values and log2 fold change,normalisation method `output_norm`, is a character string specifying normalisation method for the output data to be plotted.
 
-To find differentially abundant phyla between Tanzania and Vietnam, we use this example.
+To find differentially abundant Families between Tanzania and Vietnam, we use this example.
 ```{r warning=FALSE,message=FALSE,error=FALSE,eval=FALSE}
-physeq <- taxa_level(physeq, "Phylum")
+physeq <- taxa_level(physeq, "Family")
 ```
 ```{r warning=FALSE,message=FALSE,error=FALSE,eval=FALSE}
 NB_sig <- differential_abundance(physeq, grouping_column = "Country",output_norm=NULL,pvalue.threshold=0.05,lfc.threshold=0,filename=F)
